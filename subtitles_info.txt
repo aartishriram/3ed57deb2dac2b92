@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Dragon Ball Super Ep.02 BD 1080p x265 10bit Multi Audio ESubs
+
+Language: eng
+Title: Signs & Songs (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/2d2a734284fe4deb_eng_0.ass
+Filename: 2d2a734284fe4deb_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Closed Captions (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/d868e533e27a44b6_eng_1.ass
+Filename: d868e533e27a44b6_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Crunchyroll (RH)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/378c077e1d58ceb5_eng_2.ass
+Filename: 378c077e1d58ceb5_eng_2.ass
+
+--------------------------------------------------------------------------------
+
